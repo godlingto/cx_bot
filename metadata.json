@@ -1,0 +1,5 @@
+{
+  "name": "AniBalloons CX Bot",
+  "description": "An empathetic customer support chatbot for gaming and entertainment platforms. It uses emotion recognition to understand user sentiment and visualizes it with animated chat bubbles (AniBalloons), providing tailored, empathetic responses to enhance user experience.",
+  "requestFramePermissions": []
+}
